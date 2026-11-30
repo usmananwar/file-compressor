@@ -14,8 +14,8 @@ Get the latest Windows installer from the [Releases page](https://github.com/usm
 https://github.com/usmananwar/file-compressor/releases/latest
 ```
 
-- `File Compressor_0.1.0_x64-setup.exe` — installer (recommended)
-- `File Compressor_0.1.0_x64_en-US.msi` — MSI package
+- [`File.Compressor_0.1.0_x64-setup.exe`](https://github.com/usmananwar/file-compressor/releases/download/v0.1.0/File.Compressor_0.1.0_x64-setup.exe) — installer (recommended)
+- [`File.Compressor_0.1.0_x64_en-US.msi`](https://github.com/usmananwar/file-compressor/releases/download/v0.1.0/File.Compressor_0.1.0_x64_en-US.msi) — MSI package
 
 Both are 64-bit. The binaries are not code-signed yet, so Windows SmartScreen may warn on the first run. Build from source below if you would rather verify it yourself.
 
