@@ -1,0 +1,21 @@
+[package]
+name = "file-compressor-engine"
+description = "Compression engine for File Compressor: lossless and floor-gated lossy compression."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+jpeg-encoder = { version = "0.7", features = ["simd"] }
+jpeg-decoder = "0.3"
+oxipng = { version = "10", default-features = false, features = ["parallel"] }
+indexmap = "2"
+ssimulacra2 = "0.5"
+
+[dev-dependencies]
+tempfile = "3"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+jpeg-encoder = "0.7"

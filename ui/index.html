@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>File Compressor</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="identity">
+        <h1>File Compressor</h1>
+        <p class="promise">Makes your images and PDFs smaller.</p>
+      </div>
+      <div class="privacy" title="Nothing is uploaded. No account. No network at runtime.">
+        <span class="dot" aria-hidden="true"></span>
+        Stays on your computer
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Compression">
+      <span class="hint">
+        Drop files anywhere, then press Compress. Each file gets a
+        <code>.min</code> copy beside it — the original is never changed.
+      </span>
+      <div class="spacer"></div>
+      <button type="button" class="ghost" id="remove-selected" disabled>Remove selected</button>
+      <button type="button" class="ghost" id="add">Choose files</button>
+      <button type="button" class="primary" id="run" disabled>Compress</button>
+    </section>
+
+    <main>
+      <div class="drop" id="drop">
+        <strong>Drop images or PDFs here</strong>
+        <span>JPG, PNG and PDF. Nothing is uploaded anywhere.</span>
+      </div>
+
+      <table class="rows" id="rows" hidden>
+        <thead>
+          <tr>
+            <th scope="col" class="check">
+              <input type="checkbox" id="select-all" aria-label="Select all files" />
+            </th>
+            <th scope="col">File</th>
+            <th scope="col" class="num">Current size</th>
+            <th scope="col" class="num">New size</th>
+            <th scope="col" class="num">Saved</th>
+            <th scope="col">Result</th>
+            <th scope="col" class="check"><span class="sr-only">Remove</span></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </main>
+
+    <footer class="summary" id="summary"></footer>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
